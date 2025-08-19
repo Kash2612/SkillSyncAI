@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Alice",
+    "skills": ["React", "JavaScript", "CSS", "HTML"]
+  },
+  {
+    "name": "Bob",
+    "skills": ["Python"]
+  },
+  {
+    "name": "Charlie",
+    "skills": ["Java", "Spring Boot", "Microservices", "REST APIs"]
+  },
+  {
+    "name": "Diana",
+    "skills": ["AWS", "Terraform", "Kubernetes", "Docker", "DevOps"]
+  },
+  {
+    "name": "Ethan",
+    "skills": ["SQL", "PostgreSQL", "Database Design"]
+  },
+  {
+    "name": "Fatima",
+    "skills": ["Machine Learning", "TensorFlow", "PyTorch", "Deep Learning"]
+  },
+  {
+    "name": "George",
+    "skills": ["Cybersecurity", "Penetration Testing"]
+  },
+  {
+    "name": "Hannah",
+    "skills": ["UI/UX Design", "Figma", "Wireframing", "Prototyping"]
+  },
+  {
+    "name": "Ivan",
+    "skills": ["C++", "Embedded Systems", "Robotics", "IoT"]
+  },
+  {
+    "name": "Julia",
+    "skills": ["Mobile Development", "Swift", "Kotlin", "Flutter"]
+  },
+  {
+    "name": "Kevin",
+    "skills": ["Big Data", "Hadoop", "Spark", "Kafka", "ETL Pipelines"]
+  },
+  {
+    "name": "Laura",
+    "skills": ["Product Management", "Agile", "Scrum", "Jira"]
+  },
+  {
+    "name": "Mohammed",
+    "skills": ["GCP", "DevOps", "CI/CD", "Kubernetes"]
+  },
+  {
+    "name": "Nina",
+    "skills": ["Salesforce", "CRM", "Apex", "Service Cloud"]
+  },
+  {
+    "name": "Oscar",
+    "skills": ["Rust"]
+  },
+  {
+    "name": "Priya",
+    "skills": ["Data Science", "Pandas", "NumPy", "Scikit-learn", "Visualization"]
+  },
+  {
+    "name": "Quentin",
+    "skills": ["Networking", "Linux", "Windows Server", "PowerShell"]
+  },
+  {
+    "name": "Riya",
+    "skills": ["Natural Language Processing", "NLP", "Transformers"]
+  },
+  {
+    "name": "Sam",
+    "skills": ["Go", "Microservices", "Cloud Native"]
+  },
+  {
+    "name": "Tina",
+    "skills": ["HTML"]
+  }
+]
